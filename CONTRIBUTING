@@ -1,0 +1,73 @@
+# Contributing to Ambient Thread App
+
+Thank you for helping. This project is built by volunteers for the Ambient Thread Foundation, and contributions of every kind are welcome: code, testing, documentation, design, and feedback from people with lived experience of hearing differences.
+
+## Ground rules
+
+- Be kind and respectful. Disagree about ideas, never about people.
+- Do not share personal health information in issues, pull requests, or chats.
+- Keep to the project's purpose: general audio customization for listening comfort. The app is not a hearing aid or medical device, and its wording, labels, and screenshots must not claim to diagnose, treat, or compensate for any condition.
+
+## Licensing of contributions
+
+This project is licensed under the Apache License 2.0 (see [LICENSE](LICENSE)). By submitting a contribution, you confirm that:
+
+1. You wrote it yourself, or you have the right to submit it.
+2. You license it to the project under the Apache License 2.0.
+3. It does not include code copied from incompatible sources.
+
+**Do not copy code from GPL-licensed projects**, including LibrePods, or from code with no license. GPL code cannot be shipped through the App Store under our license. If you are unsure about a license, ask in an issue first.
+
+If you use an AI coding assistant, you are still responsible for the result. Read the code, test it, and make sure it does not reproduce licensed code you cannot reuse.
+
+## Ways to contribute
+
+- **Test**: try builds on your own iPhone and headphones, and report what works and what does not.
+- **Report bugs**: open an issue with your iPhone model, iOS version, headphone model, steps to reproduce, and what you expected.
+- **Suggest features**: open an issue describing the listening problem you want solved, not only the feature.
+- **Write code or docs**: see below.
+
+## Setting up
+
+1. Fork the repository and clone your fork.
+2. Open the project in Xcode [version].
+3. Choose your own development team under *Signing & Capabilities*.
+4. Run on a real iPhone. The iOS Simulator does not support Bluetooth.
+
+## Making a change
+
+1. Open or comment on an issue before starting large work.
+2. Create a branch from `main`, named for the change (for example `fix-balance-slider`).
+3. Keep changes small and focused.
+4. Add this header to each new source file, with the correct year and owner:
+
+   Copyright 2026 [Ambient Thread Foundation]
+   Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+5. Test on a device and note what you tested in the pull request.
+6. Open a pull request using the template [if you create one].
+
+## Dependencies
+
+Before adding a library, check its license and list it in the pull request.
+
+- Allowed: MIT, BSD, Apache 2.0.
+- Not allowed without discussion: GPL, LGPL, AGPL, or anything with no license.
+- If the library is Apache-licensed, add its notice to the [NOTICE](NOTICE) file.
+
+## Safety
+
+Features that route live microphone audio to headphones can cause loud feedback. Any change touching that path must start at a safe low volume and be tested carefully, ideally with the volume lowered first.
+
+## Hardware and brand rules
+
+- Use "works with [brand]" wording only. Do not use Apple or Bose logos, and do not imply endorsement.
+- Reverse-engineering notes must record where protocol knowledge came from. Do not paste in proprietary code, firmware, or leaked documents.
+
+## Review
+
+The lead developer, Melissa Burns, reviews pull requests. Expect a first response within 2 weeks Reviews check correctness, licensing, safety, and clarity.
+
+## Questions
+
+Open an issue, or email [hello@ambientthread.org](mailto:hello@ambientthread.org).    
